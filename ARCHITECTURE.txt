@@ -1,0 +1,15 @@
+
++----------------------+        +----------------------+        +----------------------+
+|  Sensor Data (CSV)   |  -->   |  Data Processing     |  -->   |  Model Training      |
+|  (vibration, temp...)|        |  (Pandas, scaling)   |        |  (RandomForest)      |
++----------------------+        +----------------------+        +----------------------+
+                                       |                             |
+                                       v                             v
+                                 +----------------+            +----------------+
+                                 | Saved Model    |            | Predictions     |
+                                 | model.joblib   |            | failure_proba   |
+                                 +----------------+            +----------------+
+                                       |
+                                       v
+                                  Business Analyst
+                             (Excel dashboards / reports)

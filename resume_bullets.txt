@@ -1,0 +1,6 @@
+
+Resume bullet points (copy to your CV):
+
+- Built a predictive maintenance analytics pipeline for industrial machinery using Python and Excel; engineered synthetic sensor dataset and trained a Random Forest model to estimate machine failure probability.
+- Implemented data preprocessing, feature scaling, model training, and a prediction CLI; reduced theoretical unplanned downtime by enabling early maintenance alerts.
+- Packaged project for reproducibility with README, unit tests, CI workflow, and demo materials — ready for GitHub submission and interview walkthroughs.

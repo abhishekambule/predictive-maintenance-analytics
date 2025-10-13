@@ -41,3 +41,4 @@ Predictive maintenance analytics using simulated machine sensor data. The projec
 ## Notes for Business Analysts
 - The output adds `failure_proba` and `predicted_failure` to sensor records. Use Excel pivot tables or Python to aggregate risk by machine, shift, or day.
 - Use thresholds (e.g., 0.6) to prioritize high-risk machines for maintenance.
+
